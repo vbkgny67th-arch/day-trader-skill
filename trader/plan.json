@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "DOW",
+  "side": "buy",
+  "date": "2026-12-21",
+  "setup": "orb",
+  "entry": 25.83,
+  "entry_time": "9:50 AM",
+  "entry_bar": null,
+  "interval": "5m",
+  "opening_range": {
+    "high": 25.71,
+    "low": 25.35,
+    "minutes": 15
+  },
+  "stop": 25.53,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 26.28,
+  "target_r": 1.5,
+  "target_label": "1.5R (1.5 times the risk)",
+  "risk_per_share": 0.3,
+  "reward_risk": 1.5,
+  "flat_by": "15:55",
+  "stop_detail": "($25.71 + $25.35) / 2 = $25.53",
+  "created_at": "2026-12-21T15:13:38Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
